@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import RoomCard from "@/components/RoomCard";
 import { sampleRooms } from "@/lib/sample-rooms";
+
+export const metadata: Metadata = {
+  title: { absolute: "Browse Rooms | RoomFinder" },
+  description: "Browse affordable rooms for rent and compare prices by location.",
+};
 
 export default function Home() {
   return (
