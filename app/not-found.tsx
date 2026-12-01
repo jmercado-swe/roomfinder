@@ -6,18 +6,14 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
-// Shown for any page that doesn't exist yet (like /rooms/new until it's built)
 export default function NotFound() {
   return (
-    <main className="mx-auto max-w-5xl px-4 py-16 text-center">
+    <main id="main" className="mx-auto max-w-5xl px-4 py-16 text-center">
       <h1 className="text-3xl font-bold">Page not found</h1>
       <p className="mt-3 text-slate-600">
-        This page doesn&apos;t exist yet. It may still be in progress.
+        We couldn&apos;t find that page or room. It may have been removed.
       </p>
-      <Link
-        href="/"
-        className="mt-6 inline-block rounded-lg bg-teal-700 px-4 py-2 font-semibold text-white hover:bg-teal-800"
-      >
+      <Link href="/" className="btn-primary mt-6 inline-block">
         Back to rooms
       </Link>
     </main>
