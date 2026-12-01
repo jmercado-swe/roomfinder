@@ -73,7 +73,7 @@ export default function InquiryForm({ roomId }: InquiryFormProps) {
         className="input-field"
       />
       <div id="message-error" aria-live="polite">
-        {error && <p className="text-sm text-red-700">{error}</p>}
+        {error && <p className="text-sm text-red-800">{error}</p>}
       </div>
       <button type="submit" disabled={status === "sending"} className="btn-primary">
         {status === "sending" ? "Sending..." : "Send Inquiry"}
