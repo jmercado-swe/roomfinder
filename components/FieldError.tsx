@@ -8,7 +8,7 @@ export default function FieldError({ id, errors }: FieldErrorProps) {
   return (
     <div id={id} aria-live="polite" aria-atomic="true">
       {errors?.map((error) => (
-        <p key={error} className="mt-1 text-sm text-red-700">
+        <p key={error} className="mt-1 text-sm text-red-800">
           {error}
         </p>
       ))}

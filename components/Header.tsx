@@ -7,7 +7,7 @@ export default async function Header() {
   const user = session?.user;
 
   return (
-    <header className="bg-teal-700 text-white">
+    <header className="bg-teal-800 text-white">
       <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
         <Link href="/" className="text-2xl font-bold">
           RoomFinder

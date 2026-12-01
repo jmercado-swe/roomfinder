@@ -49,7 +49,7 @@ export default function LoginForm() {
       </div>
       <input type="hidden" name="redirectTo" value={redirectTo} />
       <div id="login-error" aria-live="polite" aria-atomic="true">
-        {errorMessage && <p className="text-sm text-red-700">{errorMessage}</p>}
+        {errorMessage && <p className="text-sm text-red-800">{errorMessage}</p>}
       </div>
       <button type="submit" disabled={isPending} className="btn-primary w-full">
         {isPending ? "Logging in..." : "Log in"}
